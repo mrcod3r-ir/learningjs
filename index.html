@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      var name = "ali";
+      let age = 24;
+      const gender = 1;
+      let isActive = true;
+      let data = null;
+      // console.log(typeof name);
+
+      function greeting(who) {
+        /* console.log("hey  " + who);
+         */
+        return `hello ${who}`;
+      }
+
+      // console.log(greeting(name));
+
+      const grt = (name) => "hello " + name;
+
+      const grt2 = (name, gender) => {
+        let msg = "";
+
+        if (!gender) {
+          return "pls input gender";
+        }
+
+        switch (gender) {
+          case "male":
+            msg = "hello mr ";
+            break;
+          case "female":
+            msg = "hello miss ";
+            break;
+          default:
+            msg = "hello ";
+        }
+
+        if (!name) {
+          return "pls input name";
+        }
+        return msg + name;
+      };
+
+      console.log(grt2("zahra", "female"));
+    </script>
+  </body>
+</html>
