@@ -1,0 +1,4 @@
+html[isDark="1"] {
+  background-color: black;
+  color: white;
+}
