@@ -31,16 +31,13 @@
           return "pls input gender";
         }
 
-        switch (gender) {
-          case "male":
-            msg = "hello mr ";
-            break;
-          case "female":
-            msg = "hello miss ";
-            break;
-          default:
-            msg = "hello ";
-        }
+        // condition ? true  : false
+
+        gender == "male"
+          ? (msg = "hello mr ")
+          : gender == "female"
+            ? (msg = "hello miss ")
+            : (msg = "hello ");
 
         if (!name) {
           return "pls input name";
@@ -48,7 +45,8 @@
         return msg + name;
       };
 
-      console.log(grt2("zahra", "female"));
+      let msg = grt2("zahra", "female");
+      console.log(msg);
     </script>
   </body>
 </html>
